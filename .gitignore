@@ -1,0 +1,11 @@
+*.exe
+private/
+host.json
+.env*
+*.log
+*.jsonl
+*.pem
+*.key
+*.zip
+*.bak
+*.local.*

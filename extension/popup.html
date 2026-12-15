@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8">
+<style>body{width:390px;padding:12px;font:14px system-ui;color:#19324a}button,textarea{box-sizing:border-box;width:100%;padding:9px;margin:4px 0;font:inherit}button{cursor:pointer;background:#165e55;color:white;border:0;border-radius:6px}button:disabled{opacity:.45}p{white-space:pre-wrap}a{display:block;margin:9px 0}</style>
+<h2>JobPilot</h2>
+<button id="search">Поиск на hh.ru</button>
+<section hidden id="tracking"><select id="stage"><option>Сохранена</option><option>Отклик</option><option>Интервью</option><option>Отказ</option><option>Оффер</option></select><button id="track">Записать статус вакансии</button></section><div id="jobs"></div><p id="status"></p>
+<section hidden id="form">
+Вопрос или выделенный текст
+<textarea id="q" rows="4"></textarea>
+<button id="ask">Записать вопрос и найти ответ</button>
+<p id="source"></p>
+<textarea id="a" rows="6" placeholder="Ваш ответ"></textarea>
+<select id="field" style="width:100%"></select>
+<button id="save">Сохранить мой ответ</button>
+<button id="fill">Вставить без отправки</button>
+<button id="next">Следующее поле</button></section><script src="popup.js"></script>

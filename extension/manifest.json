@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "JobPilot",
+  "version": "0.2.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6iYnlB2OTHafReVtnakJMfF9JRnwKVwDIV4feMYlwaX4nSlO6uCpTeE23/R+Co43mMyG6+eEdlNMjGsJ9fCFh9A9BkZQNZM1GXnfpIRfvbvVVfjzBV1a1iQz0NdOMA63ndffVt9059kYKTSPP2xDVcXwO1Mjq8pkG5Z9BRgQ9onfNrDHrVnHvfMZN5dWKtuRjhrEeGVSZSZxvRW4BMabkLL92xqCvR62msd9Sk0Ii96UE+qr/wyR7rXj0zDd+37Y3C3IX1Pu4zppL4nQsW0TEeZoaIfwbWPjQjKRDaGl8Z9IfzjianFqPHusp7X5YXqUecTAUgDkLByzm1K/bfG0jQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

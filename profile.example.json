@@ -1,0 +1,10 @@
+{
+  "Search": "Python OR FastAPI OR Backend OR ML",
+  "Topics": [
+    {"Name":"Python", "Terms":["python","fastapi","django","питон"], "Weight":3},
+    {"Name":"Backend", "Terms":["backend","back end","бэкенд","бекенд"], "Weight":2},
+    {"Name":"ML", "Terms":["ml","machine learning","машинное обучение","llm","rag","computer vision"], "Weight":2},
+    {"Name":"Docker", "Terms":["docker","докер","контейнеризация"], "Weight":1, "Answer":""},
+    {"Name":"Go", "Terms":["golang","go"], "Weight":1}
+  ]
+}
